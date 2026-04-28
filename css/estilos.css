@@ -1,0 +1,74 @@
+/* assets/css/estilos.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --danger: #ef4444;
+    --success: #22c55e;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #1e293b;
+    --border: #e2e8f0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: var(--card);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Encabezados y Navegación */
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--bg);
+    padding-bottom: 15px;
+}
+
+.nav-top { margin-bottom: 15px; }
+.nav-top a { text-decoration: none; color: var(--primary); font-weight: 600; }
+
+/* Tablas Modernas */
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th { text-align: left; background: #f8fafc; padding: 15px; color: #64748b; font-size: 0.75rem; text-transform: uppercase; }
+td { padding: 15px; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+tr:hover { background-color: #f8fafc; }
+
+/* Botones de Acción */
+.btn {
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-primary { background: var(--primary); color: white; }
+.btn-primary:hover { background: var(--primary-hover); }
+
+.btn-edit { color: var(--primary); font-weight: bold; margin-right: 12px; text-decoration: none; }
+.btn-delete { color: var(--danger); font-weight: bold; text-decoration: none; }
+
+/* Formularios */
+.form-card { max-width: 500px; margin: 20px auto; padding: 20px; border: 1px solid var(--border); border-radius: 10px; }
+label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 0.9rem; }
+input { width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid var(--border); border-radius: 8px; box-sizing: border-box; }
+input:focus { border-color: var(--primary); outline: none; box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1); }
